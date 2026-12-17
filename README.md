@@ -1,4 +1,4 @@
-# Deucarian UI Flow
+# KernKit UI Flow
 
 ## Typed definition workflow
 
@@ -176,7 +176,7 @@ Public host APIs are main-thread-only and throw a contextual `UIFlowNavigationEx
 
 ## Logging
 
-UI Flow logs through stable Deucarian Logging categories:
+UI Flow logs through stable KernKit Logging categories:
 
 - `UIFlow`
 - `UIFlow.Navigation`
@@ -185,7 +185,7 @@ UI Flow logs through stable Deucarian Logging categories:
 - `UIFlow.Validation`
 - `UIFlow.Samples`
 
-Configure Deucarian Logging filters by category and level to isolate navigation queue, screen lifecycle, uGUI adapter, project validation, or sample output. UI Flow does not add telemetry, analytics, or remote reporting.
+Configure KernKit Logging filters by category and level to isolate navigation queue, screen lifecycle, uGUI adapter, project validation, or sample output. UI Flow does not add telemetry, analytics, or remote reporting.
 
 ## Samples
 
@@ -201,7 +201,7 @@ The sample uses `UIFlowButtonAction` plus action assets. The old separate button
 
 The editor assembly uses `com.deucarian.editor` for its Control Center contribution and shared debugger workbench. Runtime UI Flow assemblies remain independent of Editor.
 
-Aside from Deucarian Common, Deucarian Logging, and Unity uGUI support, this package intentionally has no runtime dependency on Core State, API, Session, UI Binding, Object Selection, or Integration packages.
+Aside from KernKit Common, KernKit Logging, and Unity uGUI support, this package intentionally has no runtime dependency on Core State, API, Session, UI Binding, Object Selection, or Integration packages.
 
 Planned separate integrations:
 
@@ -239,7 +239,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
